@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Email Validator</title>
+
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f7f8;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    h2 {
+      color: #333;
+    }
+
+    input[type="text"] {
+      padding: 10px 15px;
+      width: 280px;
+      font-size: 16px;
+      border: 2px solid #ccc;
+      border-radius: 6px;
+      outline: none;
+      margin: 10px 0;
+      transition: border 0.3s;
+    }
+
+    input[type="text"]:focus {
+      border-color: #007BFF;
+    }
+
+    button {
+      padding: 10px 20px;
+      background-color: #007BFF;
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+
+    #result {
+      margin-top: 15px;
+      font-size: 18px;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Email Validator</h2>
+
+  <input type="text" id="email" placeholder="Enter your email" />
+  <button onclick="validateEmail()">Validate</button>
+
+  <p id="result"></p>
+
+  <script>
+    function validateEmail() {
+      const email = document.getElementById("email").value;
+      const result = document.getElementById("result");
+
+      const regex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-z]{2,}$/;
+
+      if (regex.test(email)) {
+        result.innerHTML = "✅ Valid email address.";
+        result.style.color = "green";
+      } else {
+        result.innerHTML = "❌ Invalid email address.";
+        result.style.color = "red";
+      }
+    }
+  </script>
+
+</body>
+</html>
