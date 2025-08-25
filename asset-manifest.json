@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/sampleReactNotes/static/css/main.30aef85a.css",
+    "main.js": "/sampleReactNotes/static/js/main.c6bb409f.js",
+    "static/js/453.e819318b.chunk.js": "/sampleReactNotes/static/js/453.e819318b.chunk.js",
+    "index.html": "/sampleReactNotes/index.html",
+    "main.30aef85a.css.map": "/sampleReactNotes/static/css/main.30aef85a.css.map",
+    "main.c6bb409f.js.map": "/sampleReactNotes/static/js/main.c6bb409f.js.map",
+    "453.e819318b.chunk.js.map": "/sampleReactNotes/static/js/453.e819318b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.30aef85a.css",
+    "static/js/main.c6bb409f.js"
+  ]
+}
